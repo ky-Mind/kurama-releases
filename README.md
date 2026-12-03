@@ -23,22 +23,8 @@ Repo ini berisi **berkas unduhan aplikasi** dan kode pembungkus aplikasi desktop
 ## Sekilas
 
 <p align="center">
-  <img src="docs/img/demo.gif" width="640" alt="Sekilas situs Kurama: halaman masuk, fitur, harga, dan dokumentasi">
+  <img src="docs/img/demo.gif" width="260" alt="Sekilas tampilan Kurama">
 </p>
-
-<table>
-  <tr>
-    <td align="center" width="72%"><img src="docs/img/beranda.png" alt="Halaman masuk Kurama di desktop"><br><sub>Halaman masuk (desktop)</sub></td>
-    <td align="center"><img src="docs/img/android.png" width="220" alt="Kurama di layar HP"><br><sub>Di layar HP</sub></td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2"><img src="docs/img/fitur.png" width="49%" alt="Halaman fitur Kurama"> <img src="docs/img/harga.png" width="49%" alt="Halaman harga Kurama"><br><sub>Fitur dan paket harga</sub></td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2"><img src="docs/img/dokumentasi.png" width="80%" alt="Dokumentasi Kurama"><br><sub>Dokumentasi berbahasa Indonesia</sub></td>
-  </tr>
-</table>
-
 ## Fitur utama
 
 - **Dua model**: *kurama Mini* yang cepat dan hemat untuk tugas harian, *kurama Pro* untuk penalaran yang lebih dalam
