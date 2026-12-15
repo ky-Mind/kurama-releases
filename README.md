@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/macOS-.dmg-000000?logo=apple&logoColor=white" alt="macOS">
   <img src="https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white" alt="Electron">
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/lisensi-MIT-5c8a45" alt="MIT">
 </p>
 
 **Kurama** adalah teman berpikir untuk ide, tulisan, dan kode, dibuat oleh **KyMind**. Ajak Kurama bercakap dalam bahasa sehari-hari: menjelaskan konsep, merangkum dokumen, menulis dan memperbaiki kode, membuat halaman web atau diagram, sampai menyusun rencana. Bisa dipakai di browser, Android, Linux, Windows, dan macOS. Chat, project, dan pengaturanmu tersinkron otomatis selama kamu masuk dengan akun yang sama.
@@ -86,3 +87,7 @@ Dokumentasi lengkap pemakaian Kurama ada di <https://kurama.xianzing.my.id/docs>
 ---
 
 <p align="center"><sub>© KyMind · Dibuat oleh <a href="https://github.com/ky-Mind">ky-Mind</a> · <a href="https://kymind.web.id">kymind.web.id</a></sub></p>
+
+## Lisensi
+
+Dirilis di bawah lisensi [MIT](LICENSE) © 2026 ky-Mind. Bebas dipakai, diubah, dan disebarkan selama tetap menyertakan pemberitahuan hak cipta ini.
